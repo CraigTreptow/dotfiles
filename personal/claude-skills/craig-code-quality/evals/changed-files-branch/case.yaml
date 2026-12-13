@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: changed-files-branch
+expected_outcome: |
+  RubyCritic analysis limited to Ruby files changed on the current branch vs main (the new Contact::DigestBuilder), with its rating, smells explained, and concrete fix suggestions; no code changes.

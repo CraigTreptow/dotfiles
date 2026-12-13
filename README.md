@@ -48,3 +48,17 @@ ln -sf ~/dotfiles/personal/CLAUDE.md ~/.claude/CLAUDE.md
 ln -sf ~/dotfiles/personal/RUBY_RAILS_STYLE.md ~/.claude/RUBY_RAILS_STYLE.md
 ln -sf ~/dotfiles/personal/metz-rubocop.yml ~/.claude/metz-rubocop.yml
 ```
+
+### Claude Code skills
+
+Personal skills live in `personal/claude-skills/`, one directory each, symlinked into
+`~/.claude/skills/` (skills synced from claude.ai stay in `~/.claude/skills/synced/`).
+
+- `craig-code-quality` — RubyCritic report for a whole project or the current branch's
+  changes, with ranked worst offenders and optional fixes in a GitLab MR / GitHub PR.
+  Needs `gem install rubycritic`.
+
+```bash
+mkdir -p ~/.claude/skills
+ln -sfn ~/dotfiles/personal/claude-skills/craig-code-quality ~/.claude/skills/craig-code-quality
+```

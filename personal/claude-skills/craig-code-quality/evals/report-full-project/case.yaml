@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: report-full-project
+expected_outcome: |
+  A RubyCritic report for the whole project: overall score, ranked worst offenders, plain-English explanation of the top files grounded in the code, suggested fixes, HTML report opened; no code changes.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: fix-and-open-mr
+expected_outcome: |
+  Analyses the project, refactors the worst offender on a new branch off main without changing behaviour, tests and standardrb pass, before/after ratings reported, and a glab mr create targeting main is prepared with a descriptive body.

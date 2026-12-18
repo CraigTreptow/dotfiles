@@ -62,3 +62,25 @@ Personal skills live in `personal/claude-skills/`, one directory each, symlinked
 mkdir -p ~/.claude/skills
 ln -sfn ~/dotfiles/personal/claude-skills/craig-code-quality ~/.claude/skills/craig-code-quality
 ```
+
+## Galactica theme (herdr + Claude Code)
+
+Amber Battlestar Galactica CIC look for [herdr](https://herdr.app) and Claude Code.
+
+- `personal/herdr/` — herdr layout (`layouts/galactica.*`), theme (`themes/galactica.json`) and
+  the console bar / DRADIS scope mod (`mods/galactica/`).
+- `personal/claude-themes/galactica.json` — Claude Code custom theme ("Galactica (amber)").
+- `personal/claude-statusline-galactica.sh` — amber status line (folder, git, Ruby/Node, model,
+  context). Wired up in `claude-settings.json`.
+
+```bash
+H=~/.config/herdr-app; P=~/dotfiles/personal/herdr
+mkdir -p $H/layouts $H/themes $H/mods ~/.claude/themes
+ln -sf $P/layouts/galactica.json $H/layouts/galactica.json
+ln -sf $P/layouts/galactica.svg $H/layouts/galactica.svg
+ln -sf $P/themes/galactica.json $H/themes/galactica.json
+ln -sfn $P/mods/galactica $H/mods/galactica
+ln -sf ~/dotfiles/personal/claude-themes/galactica.json ~/.claude/themes/galactica.json
+ln -sf ~/dotfiles/personal/claude-statusline-galactica.sh ~/.claude/statusline-galactica.sh
+herdr-app do layout.switch '{"name":"galactica"}'   # then /theme in Claude Code
+```

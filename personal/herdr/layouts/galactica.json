@@ -1,0 +1,76 @@
+{
+  "id": "root",
+  "type": "column",
+  "title": "Galactica CIC",
+  "preview": "layouts/galactica.svg",
+  "titlebar": "none",
+  "traffic_lights": [14, 14],
+  "theme": "galactica",
+  "ui_font": "JetBrains Mono",
+  "font_size": 14,
+  "terminal_padding": [8, 6],
+  "background": "canvas",
+  "children": [
+    {
+      "id": "console",
+      "type": "block",
+      "size": { "px": 40 },
+      "window_drag": true,
+      "content": { "mod": "galactica", "props": { "role": "bar" } }
+    },
+    {
+      "id": "deck",
+      "type": "row",
+      "divider": { "width": 1, "color": "border", "hover": "accent", "active": "accent" },
+      "children": [
+        {
+          "id": "sidebar",
+          "type": "column",
+          "size": { "px": 272 },
+          "min": 44,
+          "max": 480,
+          "background": "chrome",
+          "divider": { "width": 1, "color": "border", "hover": "accent", "active": "accent" },
+          "children": [
+            {
+              "id": "dradis",
+              "type": "block",
+              "size": { "px": 310 },
+              "min": 160,
+              "content": { "mod": "galactica", "props": { "role": "dradis" } }
+            },
+            { "id": "spaces", "type": "block", "size": { "weight": 1 }, "min": 80, "content": { "mod": "spaces" } },
+            { "id": "agents", "type": "block", "size": { "weight": 1 }, "min": 80, "content": { "mod": "agents" } }
+          ]
+        },
+        {
+          "id": "work",
+          "type": "column",
+          "resizable": false,
+          "children": [
+            { "id": "tabs", "type": "block", "size": { "px": 32 }, "content": { "mod": "tabs" } },
+            {
+              "id": "main",
+              "type": "block",
+              "background": "canvas",
+              "padding": 6,
+              "content": {
+                "tab": "active",
+                "pane": {
+                  "gap": 6,
+                  "radius": 0,
+                  "background": "background",
+                  "border": { "width": 1, "color": "border" },
+                  "focus": { "width": 1, "color": "accent" },
+                  "veil": 0.2,
+                  "lone": true,
+                  "header": { "content": { "mod": "pane" }, "height": 28, "position": "top", "reveal": "always" }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
